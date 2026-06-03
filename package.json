@@ -1,16 +1,25 @@
 {
   "name": "@charliewilco/async-file-reader",
   "version": "0.0.2",
-  "main": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "browser": "./index.js",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "Readme.md"
+  ],
   "repository": "charliewilco/async-file-reader",
   "license": "MIT",
   "scripts": {
-    "prepare": "yarn build",
-    "build": "tsc"
-  },
-  "devDependencies": {
-    "typescript": "^3.6.2"
+    "test": "node test.js"
   },
   "author": "Charles ⚡ <charlespeters42@gmail.com>"
 }
